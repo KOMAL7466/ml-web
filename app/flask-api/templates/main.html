@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MBPTI Personality Test Checker API</title>
+    <link
+      rel="shortcut icon"
+      type="image/png"
+      href="https://bolajiayodeji.com/favicon.png"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <main class="flex min-h-screen flex-col items-center justify-between lg:p-24">
+    <div class="p-12 border border-black rounded-lg text-center">
+      <p class="mb-8">
+        Use the <b>/predict</b> API route to make a GET request and pass in the
+        data with a <b>?message=</b> parmeter like so:
+      </p>
+      <a
+        class="text-gray-700 text-center"
+        href="/predict?message=The last time you considered giving up on your dreams but didn't… what kept you going?"
+        >http://127.0.0.1:5000/predict?message=The last time you considered
+        giving up on your dreams but didn't… what kept you going?</a
+      >
+    </div>
+
+    <!--Footer section with links to the workshop resources-->
+    <div
+      class="border-t pt-12 mb-32 grid text-center lg:mb-0 lg:grid-cols-4 lg:text-left"
+    >
+      <a
+        href="https://github.com/BolajiAyodeji/deploy-ml-web-workshop/blob/main/lessons/01.md"
+        class="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <h2 class="mb-3 text-2xl font-semibold">
+          workshop lessons
+          <span
+            class="inline-block transition-transform group-hover:translate-x-1 motion-reduce:transform-none"
+          >
+            →
+          </span>
+        </h2>
+        <p class="m-0 max-w-[30ch] text-sm opacity-50">
+          Explore all the lessons and resources in this workshop.
+        </p>
+      </a>
+
+      <a
+        href="https://github.com/BolajiAyodeji/deploy-ml-web-workshop/tree/main/model"
+        class="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <h2 class="mb-3 text-2xl font-semibold">
+          models
+          <span
+            class="inline-block transition-transform group-hover:translate-x-1 motion-reduce:transform-none"
+          >
+            →
+          </span>
+        </h2>
+        <p class="m-0 max-w-[30ch] text-sm opacity-50">
+          Explore the Jupyter notebooks with the machine learning models.
+        </p>
+      </a>
+
+      <a
+        href="https://github.com/BolajiAyodeji/deploy-ml-web-workshop/tree/main/app/flask-app"
+        class="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <h2 class="mb-3 text-2xl font-semibold">
+          flask-app
+          <span
+            class="inline-block transition-transform group-hover:translate-x-1 motion-reduce:transform-none"
+          >
+            →
+          </span>
+        </h2>
+        <p class="m-0 max-w-[30ch] text-sm opacity-50">
+          Explore the flask-app code in this workshop.
+        </p>
+      </a>
+
+      <a
+        href="https://github.com/BolajiAyodeji/deploy-ml-web-workshop/tree/main/app/nextjs-flask-app"
+        class="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <h2 class="mb-3 text-2xl font-semibold">
+          nextjs-flask-app
+          <span
+            class="inline-block transition-transform group-hover:translate-x-1 motion-reduce:transform-none"
+          >
+            →
+          </span>
+        </h2>
+        <p class="m-0 max-w-[30ch] text-sm opacity-50">
+          Explore the nextjs-flask-app code in this workshop.
+        </p>
+      </a>
+    </div>
+  </main>
+</html>
